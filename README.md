@@ -16,6 +16,7 @@ I'm Daniel Mabadeje, a software engineer with over 5 years of professional exper
 - [Batchmail](https://github.com/DanielMabadeje/Batchmail): a Chrome extension for bulk and mail-merge sending through your own Gmail account
 - [php-solidity](https://github.com/DanielMabadeje/php-solidity): an open-source PHP-to-Solidity transpiler, published on Packagist
 - [Laravel DAO Generator](https://github.com/DanielMabadeje/laravel-dao-generator): a Laravel package for generating DAO classes
+- [NativePHP Mobile Reorderable](https://github.com/DanielMabadeje/nativephp-mobile-reorderable): a NativePHP plugin for reorderable lists in mobile apps
 
 ### Community
 
