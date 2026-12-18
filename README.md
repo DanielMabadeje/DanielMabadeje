@@ -21,12 +21,12 @@ I'm Daniel Mabadeje, a software engineer with over 5 years of professional exper
 
 I co-founded [PHPTalks](https://phptalks.org/), a community for PHP and Laravel developers, and I co-organize [PHPConnect](https://connect.phptalks.org/), our annual online conference.
 
-### GitHub stats
 
-<p align="center">
+
+<!-- <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=DanielMabadeje&show_icons=true&count_private=true&include_all_commits=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielMabadeje&layout=compact" />
-</p>
+</p> -->
 
 ### Get in touch
 
