@@ -18,7 +18,7 @@ I'm Daniel Mabadeje, a full-stack software developer based in Lagos, Nigeria. I'
 
 ### Community
 
-I co-founded [PHPTalks Nigeria](https://phptalks.org/), a community for PHP and Laravel developers, and I co-organize [PHPConnect](https://connect.phptalks.org/), our annual online conference.
+I co-founded [PHPTalks](https://phptalks.org/), a community for PHP and Laravel developers, and I co-organize [PHPConnect](https://connect.phptalks.org/), our annual online conference.
 
 ### GitHub stats
 
