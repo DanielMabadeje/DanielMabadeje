@@ -1,6 +1,7 @@
 ### Hi there 👋
 
-I'm Daniel Mabadeje, a full-stack software developer based in Lagos, Nigeria. I've been writing code since 2018 and professionally since 2021. I hold a B.Eng in Computer Engineering from the University of Uyo, and I'm open to software engineering opportunities.
+I'm Daniel Mabadeje, a software engineer with over 5 years of professional experience, based in Nigeria. I hold a B.Eng in Computer Engineering from the University of Uyo, and I'm open to software engineering opportunities.
+
 
 ### What I work with
 
